@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OffBit | Artisan Experiences</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <a href="#">OffBit</a>
+        </div>
+        
+        <div class="navbar-links">
+            <a href="#explore-section" class="nav-explore" data-tooltip="I want to join a workshop">Explore</a>
+            <a href="#host-section" class="nav-host" data-tooltip="I want to host a workshop">Host</a>
+        </div>
+
+        <div class="navbar-cta">
+            <a href="#host-section" class="btn-primary-nav">Become a Host</a>
+        </div>
+    </nav>
+
+    <header class="hero-section" style="background-image: url('pottery_class.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Create Something Real.</h1>
+                <p>Discover pottery workshops, dance classes, music lessons, cooking experiences, and more.</p>
+                <div class="hero-actions">
+                    <a href="#explore-section" class="btn-primary">Explore Workshops</a>
+                    <a href="#host-section" class="btn-secondary">Become a Host</a>
+                </div>
+            </div>
+            <div class="hero-collage">
+                <a href="#dance-section" class="collage-card" style="background-image: url('dance_class.jpg');">
+                    <div class="card-overlay"></div><span class="card-title">Dance</span>
+                </a>
+                <a href="#music-section" class="collage-card" style="background-image: url('music_class.jpg');">
+                    <div class="card-overlay"></div><span class="card-title">Music</span>
+                </a>
+                <a href="#cooking-section" class="collage-card" style="background-image: url('cooking_class.jpg');">
+                    <div class="card-overlay"></div><span class="card-title">Cooking</span>
+                </a>
+                <a href="#yoga-section" class="collage-card" style="background-image: url('yoga_class.jpg');">
+                    <div class="card-overlay"></div><span class="card-title">Yoga</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="explore-section" class="explore-container">
+        <div class="explore-header">
+            <div class="header-titles">
+                <h2>Explore Workshops Nearby</h2>
+                <p>Discover hands-on experiences hosted by creators in your city.</p>
+            </div>
+            <a href="#all-workshops" class="view-all-link">View All &rarr;</a>
+        </div>
+
+        <div class="category-filters">
+            <a href="#" class="filter-pill active">All</a>
+            <a href="#" class="filter-pill">Pottery</a>
+            <a href="#" class="filter-pill">Dance</a>
+            <a href="#" class="filter-pill">Music</a>
+            <a href="#" class="filter-pill">Cooking</a>
+            <a href="#" class="filter-pill">Yoga</a>
+            <a href="#" class="filter-pill">Photography</a>
+        </div>
+
+        <div class="workshop-grid">
+            <div class="workshop-card">
+                <div class="card-img-wrapper"><div class="card-img" style="background-image: url('pottery_class.jpg');"></div></div>
+                <div class="card-content">
+                    <h3 class="card-title">Pottery Wheel Workshop</h3>
+                    <div class="card-host"><div class="host-avatar" style="background-image: url('avatar1.jpg');"></div><span class="host-name">Hosted by Sarah Chen</span></div>
+                    <div class="card-meta">
+                        <span class="meta-item">📍 Bangalore</span><span class="meta-item">📅 Oct 24</span>
+                        <span class="meta-item">👥 18 Joined</span><span class="meta-item accent-text">🎟 4 Seats Left</span>
+                    </div>
+                    <div class="card-footer"><span class="card-rating">⭐ 4.9</span><span class="card-price">₹2,499</span></div>
+                </div>
+            </div>
+            
+            <div class="workshop-card">
+                <div class="card-img-wrapper"><div class="card-img" style="background-image: url('dance_class.jpg');"></div></div>
+                <div class="card-content">
+                    <h3 class="card-title">Contemporary Movement</h3>
+                    <div class="card-host"><div class="host-avatar" style="background-image: url('avatar2.jpg');"></div><span class="host-name">Hosted by Anjali Rao</span></div>
+                    <div class="card-meta">
+                        <span class="meta-item">📍 Greater Noida</span><span class="meta-item">📅 Nov 02</span>
+                        <span class="meta-item">👥 12 Joined</span><span class="meta-item accent-text">🎟 2 Seats Left</span>
+                    </div>
+                    <div class="card-footer"><span class="card-rating">⭐ 4.8</span><span class="card-price">₹1,499</span></div>
+                </div>
+            </div>
+
+            <div class="workshop-card">
+                <div class="card-img-wrapper"><div class="card-img" style="background-image: url('music_class.jpg');"></div></div>
+                <div class="card-content">
+                    <h3 class="card-title">Acoustic Guitar Basics</h3>
+                    <div class="card-host"><div class="host-avatar" style="background-image: url('avatar3.jpg');"></div><span class="host-name">Hosted by Rahul Sharma</span></div>
+                    <div class="card-meta">
+                        <span class="meta-item">📍 Delhi</span><span class="meta-item">📅 Nov 15</span>
+                        <span class="meta-item">👥 20 Joined</span><span class="meta-item accent-text">🎟 8 Seats Left</span>
+                    </div>
+                    <div class="card-footer"><span class="card-rating">⭐ 4.9</span><span class="card-price">₹1,999</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="host-section" class="host-container">
+        
+        <div class="host-pitch">
+            <h2>Host Your Workshop</h2>
+            <p class="host-subtitle">Turn your skills into experiences people love.</p>
+            <p class="host-desc">Whether you teach pottery, dance, music, cooking, photography, yoga, or any other skill, OffBit helps you connect with learners and manage your workshops.</p>
+            <ul class="host-benefits">
+                <li>✓ Create workshops easily</li>
+                <li>✓ Set your own pricing</li>
+                <li>✓ Manage seats and batches</li>
+                <li>✓ Reach more learners</li>
+            </ul>
+            <a href="#abridged-form" class="btn-primary">Become a Host</a>
+        </div>
+
+        <div class="host-form-area" id="abridged-form">
+            <div class="form-card-abridged">
+                <div class="form-header-clean">
+                    <h3>Workshop Basics</h3>
+                    <p>Start with the essentials. You can add schedules, locations, and photos in the next step.</p>
+                </div>
+
+                <div class="input-group">
+                    <label>Your Full Name</label>
+                    <input type="text" placeholder="Sarah Chen">
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="sarah@example.com">
+                </div>
+
+                <div class="input-group">
+                    <label>Workshop Name</label>
+                    <input type="text" placeholder="e.g. Intro to Wheel Throwing">
+                </div>
+
+                <div class="input-grid-2">
+                    <div class="input-group">
+                        <label>Category</label>
+                        <select>
+                            <option>Pottery</option><option>Dance</option><option>Music</option>
+                            <option>Cooking</option><option>Photography</option><option>Yoga</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Price (₹)</label>
+                        <input type="number" placeholder="2499">
+                    </div>
+                </div>
+
+                <div class="input-grid-2">
+                    <div class="input-group">
+                        <label>Proposed Date</label>
+                        <input type="date">
+                    </div>
+                    <div class="input-group">
+                        <label>City</label>
+                        <input type="text" placeholder="Bangalore">
+                    </div>
+                </div>
+
+                <button class="btn-primary btn-submit-clean">Continue Setup &rarr;</button>
+            </div>
+        </div>
+
+        <div class="host-preview-area">
+            <div class="preview-sticky">
+                <span class="preview-label">Static Preview Placeholder</span>
+                <div class="workshop-card preview-card-static">
+                    <div class="card-img-wrapper"><div class="card-img" style="background-color: #D8B08C;"></div></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Your Workshop Name</h3>
+                        <div class="card-host"><div class="host-avatar"></div><span class="host-name">Hosted by You</span></div>
+                        <div class="card-meta">
+                            <span class="meta-item">📍 Your City</span>
+                            <span class="meta-item">📅 Your Date</span>
+                            <span class="meta-item">👥 0 Joined</span>
+                            <span class="meta-item accent-text">🎟 Capacity</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-rating">⭐ New</span>
+                            <span class="card-price">₹ Price</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+</html>
